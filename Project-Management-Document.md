@@ -306,5 +306,6 @@ Administrators will receive requests from people to promote them to expert, they
 Dependent On:
 - Create a Administrator User  
   
-### GANTT Chart<a name="gantt_chart"></a>  
+<a name="gantt_chart"></a>
+### GANTT Chart    
 
