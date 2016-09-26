@@ -12,11 +12,12 @@ The crowdsourced species identification project will improve and expand on an ex
 
 <a name="project_glossary"></a>
 ## Project Glossary  
-Definition of any words that may not be familiar to all involved in the project.
-Camera trap (CamTrap) - a motion activated camera used to take pictures of animals in certain locations
-Expert user - an approved user who has lots of experiences tagging images
-Novice user - a new user to the system that may need more guidance in tagging images
-ABMI - Alberta Biodiversity Monitoring Institute   
+Definition of any words that may not be familiar to all involved in the project.  
+  
+**Camera trap (CamTrap)** - a motion activated camera used to take pictures of animals in certain locations  
+**Expert user** - an approved user who has lots of experiences tagging images  
+**Novice user** - a new user to the system that may need more guidance in tagging images  
+**ABMI** - Alberta Biodiversity Monitoring Institute   
 
 <a name="storyboard"></a>
 ## Storyboard  
