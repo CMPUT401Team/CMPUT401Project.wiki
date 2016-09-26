@@ -8,7 +8,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Sprint Five](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_five)  
 [GANTT Chart](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#gantt_chart)  
   
-## Team Roles<a name="team_roles"></a>  
+<a name="team_roles"></a>
+## Team Roles  
 Lexie Bartlett:  
 - Front-End Implementation  
   
