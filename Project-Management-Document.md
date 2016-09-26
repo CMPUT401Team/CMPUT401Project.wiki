@@ -307,5 +307,6 @@ Dependent On:
 - Create a Administrator User  
   
 <a name="gantt_chart"></a>
-### GANTT Chart    
-
+### GANTT Chart
+![gantt chart 1](https://cloud.githubusercontent.com/assets/8978512/18821091/4cfea94e-8360-11e6-8b25-21cde99ba906.jpg)  
+![gantt chart 2](https://cloud.githubusercontent.com/assets/8978512/18821092/513d4c90-8360-11e6-8d9d-63f5f7c5d8be.jpg)
