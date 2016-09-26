@@ -1,11 +1,12 @@
 # Crowdsourced Species Identification for Camera Traps  
  
+## Contents  
 [Team Roles](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#team_roles)  
 [Project Plan](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#project_plan)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Sprint Two](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_two)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Sprint Three](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_three)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Sprint Four](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_four)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Sprint Five](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_five)  
+[>>Sprint Two](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_two)  
+[>>Sprint Three](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_three)  
+[>>Sprint Four](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_four)  
+[>>Sprint Five](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#sprint_five)  
 [GANTT Chart](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document#gantt_chart)  
   
 <a name="team_roles"></a>
