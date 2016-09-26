@@ -5,7 +5,7 @@ This components model shows a high level overview of the system architecture.  S
 More info on API that will need to be included in the architecture can be found at:  
 http://docs.panoptes.apiary.io/#reference/0/group-panoptes-api-root  
 ### Logical Model of System Domain  
-![logical model]()  
+![logical model](https://cloud.githubusercontent.com/assets/8978512/18821661/5b9269a0-8365-11e6-8256-7cf7f7cc53ba.png)  
 ### Core Dynamics Behavior of the System  
 ![core dynamics 1](https://cloud.githubusercontent.com/assets/8978512/18820916/da763cd0-835e-11e6-88bf-c610e38591c2.jpg)  
 ![core dynamics 2](https://cloud.githubusercontent.com/assets/8978512/18820919/dfd22306-835e-11e6-9dd3-1f74234a5990.jpg)
