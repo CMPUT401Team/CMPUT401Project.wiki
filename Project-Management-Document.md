@@ -35,9 +35,10 @@ Megan Sumner:
 - Back-end  
 
   
-
-## Project Plan<a name="project_plan"></a>  
-### Sprint Two<a name="sprint_two"></a>  
+<a name="project_plan"></a>
+## Project Plan  
+<a name="sprint_two"></a>  
+### Sprint Two   
 **_Create a Novice User_**   
 Expected Completion Date: October 17  
   
@@ -72,8 +73,9 @@ When user accounts are being created, make appropriate database changes to accou
 
 Dependent On:  
 - Account Creation  
-  
-### Sprint Three<a name="sprint_three"></a>  
+
+<a name="sprint_three"></a>  
+### Sprint Three  
 **_Users Can Sign In_**  
 Expected Completion Date:  October 24  
   
@@ -156,7 +158,8 @@ Once the user identifies one animal, the next set of three photos will appear. T
 Dependent On: 
 - User Can Submit Their Animal Identification  
   
-### Sprint Four<a name="sprint_four"></a>  
+<a name="sprint_four"></a>
+### Sprint Four    
 **_Show Picture of a Selected Animal_**  
 Expected Completion Date: November 14  
   
@@ -219,7 +222,8 @@ When the user is unable to identify a photo, the suggested possibilities can be 
 Dependent On:
 - Pre Existing Implementations
   
-### Sprint Five<a name="sprint_five"></a>  
+<a name="sprint_five"></a>
+### Sprint Five    
 **_A User Can Draw Boxes Around Animals If They Are Unable to Identify Them_**  
 Expected Completion Date: November 27  
   
