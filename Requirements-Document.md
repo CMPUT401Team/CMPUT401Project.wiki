@@ -22,7 +22,7 @@ Definition of any words that may not be familiar to all involved in the project.
 <a name="storyboard"></a>
 ## Storyboard  
 Prototype screens of major workflow patterns through the system.  
-![storyboard](https://cloud.githubusercontent.com/assets/8978512/18821173/ffea22fe-8360-11e6-9643-9cc3fbf1f7ca.png)  
+![storyboard](https://cloud.githubusercontent.com/assets/8978512/18957418/33e76f86-861c-11e6-841e-03ae9deb0a0f.png)  
 
 <a name="user_stories"></a>
 ## User Stories  
