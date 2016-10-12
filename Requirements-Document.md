@@ -116,6 +116,7 @@ Prototype screens of major workflow patterns through the system.
 ## Technical Resources  
 Play framework - Used in the existing website
 - Download, documentation, and tutorials https://www.playframework.com/
+- OAuth 1.0 https://www.playframework.com/documentation/2.5.x/ScalaOAuth
   
 Scala - Will be used to extend the current APIs of the current website  
 - Coursera lesson on functional programming using Scala  https://www.coursera.org/learn/progfun1
