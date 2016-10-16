@@ -155,11 +155,15 @@ When this document was created there were 47 projects currently using Zooniverse
 ##Prioritization of the System Features: 
 
 **Priority 1**: Sprint 3/ Implementation of minimum viable prototype 
-Scala API that grabs database query (Expected completion date: Oct.26)
-Tab interface to swap identification method (Expected completion date: Oct.31)
-A user is shown three consecutive pictures of the same animal (Expected completion date: Nov. 4) 
-Once one animal is identified another identification will appear (Expected completion date: Nov.4) 
-User can submit their animal identification (Expected completion date: Nov.4) 
+- Scala API that grabs database query (Expected completion date: Oct.26)
+
+- Tab interface to swap identification method (Expected completion date: Oct.31)
+
+- A user is shown three consecutive pictures of the same animal (Expected completion date: Nov. 4) 
+
+- Once one animal is identified another identification will appear (Expected completion date: Nov.4) 
+
+- User can submit their animal identification (Expected completion date: Nov.4) 
 
 **Priority 2**: Sprint 4/Building on the MVP 
 Account Creation (Expected completion date: Nov.7) 
