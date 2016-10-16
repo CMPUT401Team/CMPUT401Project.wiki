@@ -135,8 +135,8 @@ Linode - Hosting provider for production
 Cybera - Hosting provider for test environments
 - Tutorial by Diego Serrano - https://eclass.srv.ualberta.ca/pluginfile.php/3054389/mod_resource/content/1/cybera.pdf
   
-Zooniverse - Front end tool that aids in the categorization of photos
-- Documentation with how to: https://www.zooniverse.org/lab-how-to
+Wisconsin Zooniverse Project - Front end tool that aids in the categorization of photos
+- https://github.com/zooniverse/Wisconsin-Zoo
   
 Zooniverse APIs - APIs that already exist in the Zooniverse front-end and may need to be created in the back-end as well 
 - http://docs.panoptes.apiary.io/#reference/0/group-panoptes-api-root
