@@ -166,30 +166,52 @@ When this document was created there were 47 projects currently using Zooniverse
 - User can submit their animal identification (Expected completion date: Nov.4) 
 
 **Priority 2**: Sprint 4/Building on the MVP 
-Account Creation (Expected completion date: Nov.7) 
-Users can sign in (Expected completion date: Nov.14) 
-An expert user can identify animals by text (Expected completion date: Nov.14) 
-Grab photo from database based on animal species (Expected completion date Nov.14)
-Parse animal photo database for possible identifications (Expected completion date Nov.14) 
-Show Picture of a selected animal (Expected completion date: Nov.21)
-Create a Tutorial for First Time Users (Expected completion date: Nov.21)
-A User is given a list of suggested animals based on their photo (Expected completion date: Nov.21) 
-Create a tutorial for novice users (Expected completion date: Nov.21) 
-Create a tutorial for expert users (Expected completion date: Nov.21) 
-Novice Users will have a confirmation of their animal identification appear (Expected completion date: Nov.21)
-Parse animal photo database based on CamTraps geolocation. (Expected completion date: Nov.21) 
+
+- Account Creation (Expected completion date: Nov.7) 
+
+- Users can sign in (Expected completion date: Nov.14) 
+
+- An expert user can identify animals by text (Expected completion date: Nov.14) 
+
+- Grab photo from database based on animal species (Expected completion date Nov.14)
+
+- Parse animal photo database for possible identifications (Expected completion date Nov.14) 
+
+- Show Picture of a selected animal (Expected completion date: Nov.21)
+
+- Create a Tutorial for First Time Users (Expected completion date: Nov.21)
+
+- A User is given a list of suggested animals based on their photo (Expected completion date: Nov.21) 
+
+- Create a tutorial for novice users (Expected completion date: Nov.21) 
+
+- Create a tutorial for expert users (Expected completion date: Nov.21) 
+
+- Novice Users will have a confirmation of their animal identification appear (Expected completion date: Nov.21)
+
+- Parse animal photo database based on CamTraps geolocation. (Expected completion date: Nov.21) 
 
 **Priority 3**: Sprint 5/ “Wish List” Features **
-A user can draw boxes around animals if they are unable to identify them (Expected completion date: Nov.27) 
-A Novice User will be given a list of suggested animals based on their body size (Expected completion date: Nov.27) 
-A User will be given a list of suggested animals based upon the coat pattern in their photo (Expected completion date: Nov.27) 
-Show different physical variations of an animal (Expected completion date: Nov.27) 
-Show different behavioural variations of an animal (Expected completion date: Nov.27) 
-User gains points and badges (Expected completion date: Nov.27) 
-Users have profile pictures (Expected completion date: Nov.27)
-Administrators can manually filter out photos that don’t contain animals (Expected completion date: Nov.27)
-Administrators can filter out false identifications (Expected completion date: Nov.27) 
-Administrators can promote people to experts (Expected completion date: Nov.27)
+
+- A user can draw boxes around animals if they are unable to identify them (Expected completion date: Nov.27) 
+
+- A Novice User will be given a list of suggested animals based on their body size (Expected completion date: Nov.27) 
+
+- A User will be given a list of suggested animals based upon the coat pattern in their photo (Expected completion date: Nov.27) 
+
+- Show different physical variations of an animal (Expected completion date: Nov.27) 
+
+- Show different behavioural variations of an animal (Expected completion date: Nov.27) 
+
+- User gains points and badges (Expected completion date: Nov.27) 
+
+- Users have profile pictures (Expected completion date: Nov.27)
+
+- Administrators can manually filter out photos that don’t contain animals (Expected completion date: Nov.27)
+
+- Administrators can filter out false identifications (Expected completion date: Nov.27) 
+
+- Administrators can promote people to experts (Expected completion date: Nov.27)
 
 ** These items are not necessary just things we would like to get done if we finish other parts early.
 
