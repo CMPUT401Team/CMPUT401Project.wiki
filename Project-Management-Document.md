@@ -309,5 +309,4 @@ Dependent On:
   
 <a name="gantt_chart"></a>
 ### GANTT Chart
-![gantt chart 1](https://cloud.githubusercontent.com/assets/8978512/18821091/4cfea94e-8360-11e6-8b25-21cde99ba906.jpg)  
-![gantt chart 2](https://cloud.githubusercontent.com/assets/8978512/18821092/513d4c90-8360-11e6-8d9d-63f5f7c5d8be.jpg)
+https://github.com/CMPUT401Team/CMPUT401Project/blob/master/Sprint_1/GANTT%20-%20Sheet1.pdf
