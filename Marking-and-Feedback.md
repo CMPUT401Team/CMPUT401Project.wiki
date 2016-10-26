@@ -10,3 +10,17 @@
 **UI Design [20/20]**
 
 **Project Management [20/20]** 
+
+***
+
+## **Sprint 2 [100/100]**
+
+**Requirement [20/20]**
+
+**Software Design [20/20]**
+
+**UI Design [25/25]**
+
+**Code [15/15]**
+
+**Project Management [20/20]**
