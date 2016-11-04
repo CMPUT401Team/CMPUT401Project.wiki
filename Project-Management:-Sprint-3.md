@@ -40,8 +40,16 @@ We need to build an API that will allow our front end to talk to the back end. T
 Dependent On:
 Pre Existing Implementations
 
+### A User Is Shown A Picture of an Animal from the Database for Identification
+Expected Completion Date: November 4
+
+
+A user, for each animal identification, will be given a sequence of three photos that are related to the animal that they are trying to identify. These photos will be a slice of time from when the camera trap was first triggered by the animal forward. They can be differing picture qualities and distance from the camera. The user can move backwards and forwards through the series of photos at will, and be able to skip between them.
+
+## Sprint 4
+
 ### Tab Interface to Swap Identification Method
-Expected Completion Date: October 31
+Expected Completion Date: November 7
 
 
 When a user is attempting to identify an animal they are able to tab through different options that allow differing classification styles. These classification styles vary from the expert exclusive text identification to identifying by coat type, common local animals, and animal size. This will include skeleton methods for our other identification methods.
@@ -54,19 +62,8 @@ A User is Given a List of Suggested Animals Based Upon Their Photo
 A Novice User Will be Given a List of Suggested Animals Based Upon the Body Size in The Photo
 A User Will be Given a List of Suggested Animals Based Upon the Coat Pattern in Their Photo
 
-
-### A User Is Shown Three Consecutive Picture of the Same Animal
-Expected Completion Date: November 4
-
-
-A user, for each animal identification, will be given a sequence of three photos that are related to the animal that they are trying to identify. These photos will be a slice of time from when the camera trap was first triggered by the animal forward. They can be differing picture qualities and distance from the camera. The user can move backwards and forwards through the series of photos at will, and be able to skip between them.
-
-
-Dependent On:
-Pre Existing Implementation
-
 ### Once One Animal is Identified Another Identification Will Appear
-Expected Completion Date: November 4
+Expected Completion Date: November 7
 
 
 Once the user identifies one animal, the next set of three photos will appear. This will allow the user to infinitely complete animal identification. An identification will be saved to the user’s account so they can come back to it later.
@@ -77,7 +74,7 @@ User Can Submit Their Animal Identification
 
 
 ### User Can Submit Their Animal Identification
-Expected Completion Date: November 4
+Expected Completion Date: November 7
 
 
 When a user is certain of their identification they can submit it to the database.
@@ -87,7 +84,7 @@ Pre Existing Implementations
 
 ## Sprint 4
 ### Account Creation
-Expected Completion Date: November 7
+Expected Completion Date: November 11
 
 
 Build off existing account creation tools to allow for different types of user account creation. So there is a definitely a difference between expert user and novice user.
