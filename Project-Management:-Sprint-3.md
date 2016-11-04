@@ -40,11 +40,11 @@ We need to build an API that will allow our front end to talk to the back end. T
 Dependent On:
 Pre Existing Implementations
 
-### A User Is Shown A Picture of an Animal from the Database for Identification
+### A User Is Shown A Random Picture of an Animal from the Database for Identification
 Expected Completion Date: November 4
 
 
-A user, for each animal identification, will be given a sequence of three photos that are related to the animal that they are trying to identify. These photos will be a slice of time from when the camera trap was first triggered by the animal forward. They can be differing picture qualities and distance from the camera. The user can move backwards and forwards through the series of photos at will, and be able to skip between them.
+A user, for each animal identification, will be given a photo that is related to the animal that they are trying to identify. This photo is taken directly from the ABMI database at random.
 
 ## Sprint 4
 ### Tab Interface to Swap Identification Method
