@@ -1,4 +1,4 @@
-[ApiVi Doc page](CMPUT401Project/Sprint3/Documentation/AWS$.html)
+[ApiVi Doc page](https://github.com/CMPUT401Team/CMPUT401Project/blob/master/Sprint3/Documentation/ApiV1%24.html)
 
 [Application Doc page]()
 
