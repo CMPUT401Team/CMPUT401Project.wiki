@@ -81,8 +81,6 @@ When a user is certain of their identification they can submit it to the databas
 Dependent On:
 Pre Existing Implementations
 
-
-## Sprint 4
 ### Account Creation
 Expected Completion Date: November 11
 
@@ -195,6 +193,7 @@ Show Picture of a Selected Animal
 Novice Users Will Have a Confirmation of Their Animal Identification Appear
 A User is Given a List of Suggested Animals Based Upon Their Photo
 
+## Sprint 5
 
 ### Create a Tutorial for Expert Users
 Expected Completion Date: November 21
@@ -230,7 +229,6 @@ Dependent On:
 Pre Existing Implementations
 
 
-## Sprint 5
 ### A User Can Draw Boxes Around Animals If They Are Unable to Identify Them
 Expected Completion Date: November 27
 
