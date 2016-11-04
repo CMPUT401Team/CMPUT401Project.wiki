@@ -6,7 +6,5 @@
 
 ## Sprint 3
 [Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Design-Document:-Sprint-3)
-
 [Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management:-Sprint-3)
-
 [Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management:-Sprint-3)
