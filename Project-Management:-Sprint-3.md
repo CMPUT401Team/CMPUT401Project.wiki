@@ -2,19 +2,29 @@
 ## Team Roles
 Lexie Bartlett:
 - Front-end implementation
+
+
 Wyatt Fleming:
 - Back-end Implementation
 - Database changes
+
+
 Alex Makepeace:
 - Project Management
 - Front-End Implementation
 - UI Design
+
+
 Sarah Morris:
 - Back-end Implementation
 - Database changes
+
+
 Leah Olexson:
 - UI Design
 - Front-end Implementation
+
+
 Megan Sumner
 - Integration of front and back end
 - Back-end too
