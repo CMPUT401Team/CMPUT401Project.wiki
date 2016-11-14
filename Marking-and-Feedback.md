@@ -24,3 +24,10 @@
 **Code [15/15]**
 
 **Project Management [20/20]**
+
+***
+
+## **Sprint 3 [100/100]**
+**Code, Documentation, and Testing [65/10/15]**
+
+**Project Managment [10/10]**
