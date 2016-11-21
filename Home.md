@@ -1,6 +1,6 @@
-### Welcome to the CMPUT401Project wiki!  
+## Welcome to the CMPUT401Project wiki!  
   
-## Sprint 4
+## Sprint 2
 
 [Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-2:-Design-Document)
 
