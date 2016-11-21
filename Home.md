@@ -1,8 +1,13 @@
-## Welcome to the CMPUT401Project wiki!  
+### Welcome to the CMPUT401Project wiki!  
   
-[Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Design-Document)  
-[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management-Document)  
-[Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document)  
+## Sprint 4
+
+[Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-2:-Design-Document)
+
+[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-2:-Project-Management)
+
+[Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-2:-Requirements)
+
 
 ## Sprint 3
 
