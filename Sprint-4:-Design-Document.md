@@ -29,23 +29,7 @@ Megan Sumner
 - Integration of front and back end
 - Back-end too
 
-
 ## Project Plan
-## Sprint 3
-### Scala API that Grabs Database Query
-Expected Completion Date: October 26
-
-We need to build an API that will allow our front end to talk to the back end. This API will create a specific query structure for the 
-
-Dependent On:
-Pre Existing Implementations
-
-### A User Is Shown A Random Picture of an Animal from the Database for Identification
-Expected Completion Date: November 4
-
-
-A user, for each animal identification, will be given a photo that is related to the animal that they are trying to identify. This photo is taken directly from the ABMI database at random.
-
 ## Sprint 4
 ###Parse Animal Database for Possible Identifications
 Expected Completion Date: November 20
