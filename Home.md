@@ -12,4 +12,4 @@
 
 [Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Project-Management:-Sprint-3)
 
-[Generated Documentatios](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint3/Documentation/html)
+[Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint3/Documentation/html)
