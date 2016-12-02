@@ -28,3 +28,7 @@
 [Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-4:-Requirements)
 
 [Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint4/Documentation/html)
+
+## Sprint 5
+
+[Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint5/Documentation/html)
