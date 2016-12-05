@@ -63,16 +63,16 @@ From the root directory of the camtraps project, run activator.  Once activator 
 For more complete instructions for how to install and run the backend please see: https://bitbucket.org/abmi-ic/camtraps 
 
 
-New APIs In Scala Backend
+##New APIs In Scala Backend
 
 
-Species Information:
+###Species Information:
 This api is used to get all the information about all species that is needed to display the species in the animal menu list in zooniverse.  The species that are returned are any species, in the species table,  that have a tsn_id greater than 0 
 	Method: GET
 	Headers: API-KEY
 	Endpoint: /api/v1/species-info
 	Return Values: JSON array
-[ 
+`[ 
 {
 "id": 180565,
 "common-name": "Badger",
@@ -85,27 +85,27 @@ This api is used to get all the information about all species that is needed to 
 "example-images": "unknown",
 "description": "unknown"
 }...
-]
+`]
 
 
 
 
-Species Example:
+###Species Example:
 This api returns example photos of a single species defined by the id provided in the request.  These example photos are returned in the form of urls to where they are hosted on Amazon Web Service.  They are returned in the form of an array.
 	Method: GET
 	Headers: API_KEY
 	Endpoint /api/v1/species-examples/:id
 	Return Values: JSON array  (example)
-[
+`[
   "https://camtraps.s3.amazonaws.com/examples/BlackBear1.jpg",
   "https://camtraps.s3.amazonaws.com/examples/BlackBear2.jpg",
   "https://camtraps.s3.amazonaws.com/examples/BlackBear3.jpg",
   "https://camtraps.s3.amazonaws.com/examples/BlackBear4.jpg",
   "https://camtraps.s3.amazonaws.com/examples/BlackBear5.jpg"
-]
+`]
 
 
-Random Image:
+###Random Image:
 This endpoint returns a random image from the database. Currently this endpoint returns a list containing one image, but will return a list of related images when the database updates are complete and the concept of related images exists. “id” is the id of the image in the back-end so that it can be identified and sent back to it and “link” is the url to the hosted image.
 	Method: GET
 	Headers: API_KEY
@@ -113,16 +113,16 @@ This endpoint returns a random image from the database. Currently this endpoint 
 	Return Values: Json Array (example)
 
 
-[
+`[
    {
      "id": 1,
      "link":"https://camtraps.s3.amazonaws.com/examples/BlackBear5.jpg"
    }
-]
+`]
 
 
-Tag Image:
-##
+###Tag Image:
+
 This endpoint is for classifying an image as a certain species.
 	Method: POST
 	Headers: API_KEY
