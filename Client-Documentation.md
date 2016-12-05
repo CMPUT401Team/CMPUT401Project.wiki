@@ -148,7 +148,7 @@ On success this returns:
 `{
    “status”: “OK”,
    “Message”: “Updated images with IDs: 1, 2, 3 with tag 1”
-`}
+}`
 
 
 On failure:
@@ -157,6 +157,6 @@ On failure:
 `{
    “status”: “KO”,
    “Message”: “Invalid Species or tag ID”
-`}
+}`
 
 
