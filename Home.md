@@ -1,7 +1,7 @@
 ## Welcome to the CMPUT401Project wiki!  
 
 ## Documentation
-[Client Documentation]
+[Client Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Client-Documentation)
 [Test Documentation]
   
 ## Sprint 2
