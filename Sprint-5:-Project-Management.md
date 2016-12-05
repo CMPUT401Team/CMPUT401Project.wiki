@@ -30,36 +30,6 @@ Megan Sumner
 - Back-end too
 
 ## Project Plan
-## Sprint 4
-###Parse Animal Database for Possible Identifications
-Expected Completion Date: November 20
-
-The list of available species to use for identification is populated by the database.
-
-Dependent On:
-Pre-existing Implementations
-
-### Once One Animal is Identified Another Identification Will Appear
-Expected Completion Date: November 20
-
-
-Once the user identifies one animal, the next set of photos to identify will appear. This will allow the user to infinitely complete animal identification. An identification will be saved to the user’s account so they can come back to it later.
-
-
-Dependent On:
-User Can Submit Their Animal Identification
-
-### Grab Photo From Database Based on Animal Species
-Expected Completion Date: November 23
-
-
-We need to be able to grab a specific photograph from the database upon request. The request in this case must specifically based upon the type of animal we are looking for. It is related to animals 
-
-
-Dependent On:
-Pre Existing Implementations
-
-
 ## Sprint 5
 ### User Can Submit Their Animal Identification
 Expected Completion Date: November 23
@@ -68,17 +38,6 @@ Expected Completion Date: November 23
 When a user is certain of their identification they can submit it to the database.
 Dependent On:
 Pre Existing Implementations
-
-### An Expert User Can Identify Animals By Text
-Expected Completion Date: November 27
-
-
-Expert users will have the option to identify the animal that they are examining by text entry. That text entry can be the common name or the latin name of the animal in question. Text Identification is a separate tab that is the expert users first option when a new identification set is given to them.
-
-
-Dependent On:
-Create a Novice User
-Create an Expert User
 
 ### Grab Photo From Database Based on Animal Species
 Expected Completion Date: November 27
