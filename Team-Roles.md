@@ -40,8 +40,12 @@
 * Helped with Client Documentation
 
 ###Leah Olexson:
-* Front-end Implementation
-* Front-end Testing
+* Front end css tweaks
+* Sifting through front end files for code locations for Random Image API
+* Helped with switching to ABMI specific images and text in front end
+* Helped out with CORS issues
+* Front-end Testing - writing and setup
+* Storyboarding
 
 ###Megan Sumner
 * Summary of the project in the requirement documentation
