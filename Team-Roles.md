@@ -1,12 +1,12 @@
 #ABMI: Crowdsourced Species Identification for Camera Traps
 ##Team Roles
 ###Lexie Bartlett:
--Wrote original user stories and tests in requirements document 
--Helped keep documentation up to date
--Helped Sarah implement the species list 
--Updated page to include scroll bars and pulled out some of the unimplemented stuff like filtering and searching.
--Updated the tutorial so it fit with the new system 
--Updated the team page to include our team members and took out the wisconsin specific parts
+*Wrote original user stories and tests in requirements document 
+*Helped keep documentation up to date
+*Helped Sarah implement the species list 
+*Updated page to include scroll bars and pulled out some of the unimplemented stuff like filtering and searching.
+*Updated the tutorial so it fit with the new system 
+*Updated the team page to include our team members and took out the wisconsin specific parts
 ###Wyatt Fleming:
 -Core behaviours of system (state diagram) - Initial and updates
 -Technical resources & similar products in requirements doc
