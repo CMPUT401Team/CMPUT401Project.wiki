@@ -52,3 +52,5 @@
 [Client Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Client-Documentation)
 
 [Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint5/Documentation/html)
+
+[Screencast](https://www.youtube.com/watch?v=bOmx-g4sqss)
