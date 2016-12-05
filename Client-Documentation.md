@@ -122,6 +122,7 @@ This endpoint returns a random image from the database. Currently this endpoint 
 
 
 Tag Image:
+##
 This endpoint is for classifying an image as a certain species.
 	Method: POST
 	Headers: API_KEY
@@ -132,10 +133,10 @@ This endpoint is for classifying an image as a certain species.
 The post body must contain that following:
 
 
-{
+'{
   "image-ids":[1,2,3],
   "tag-id":1
-}
+'}
 
 
 Image-ids is an array of image ids from the back-end, and tag-id is the id of the species that the list of images are being classified as.
@@ -154,8 +155,8 @@ On failure:
 
 
 `{
-`   “status”: “KO”,
-`   “Message”: “Invalid Species or tag ID”
+   “status”: “KO”,
+   “Message”: “Invalid Species or tag ID”
 `}
 
 
