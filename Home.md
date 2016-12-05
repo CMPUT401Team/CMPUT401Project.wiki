@@ -49,4 +49,6 @@
 
 [Test Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Test-Documentation)
 
+[Client Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Client-Documentation)
+
 [Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint5/Documentation/html)
