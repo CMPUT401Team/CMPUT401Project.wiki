@@ -1,4 +1,8 @@
 ## Welcome to the CMPUT401Project wiki!  
+
+## Documentation
+[Client Documentation]
+[Test Documentation]
   
 ## Sprint 2
 
