@@ -33,7 +33,7 @@
 
 [Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Design-Document)
 
-
+[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Project-Management)
 
 [Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements)
 
