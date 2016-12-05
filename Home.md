@@ -1,5 +1,8 @@
 ## Welcome to the CMPUT401Project wiki!  
 
+##Team Roles
+[Team Roles](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Team-Roles)
+
 ## Documentation
 [Client Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Client-Documentation)
 
