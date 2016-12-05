@@ -19,33 +19,36 @@
 * Random image and tag image endpoint description in Client Documentation
 
 ###Alex Makepeace:
--Initial Project Management Document - In depth writeups of every feature, both core and wish list including all specific due dates as well as dependencies
--Importing all current work items to the github for easy assignment
--Creating the initial GANTT chart which synthesized all written work items in the project management document
--Initial research into front end tests, helping set up nightwatch
--Helping write front end tests for the typical workflow of the website
--Helped with displaying a random image on the frontend
--Wrote the User Manual in our client documentation
--Kept the project management doc up to date with axed scope 
--Wrote the documentation regarding front end tests
+* Initial Project Management Document - In depth writeups of every feature, both core and wish list including all specific due dates as well as dependencies
+* Importing all current work items to the github for easy assignment
+* Creating the initial GANTT chart which synthesized all written work items in the project management document
+* Initial research into front end tests, helping set up nightwatch
+* Helping write front end tests for the typical workflow of the website
+* Helped with displaying a random image on the frontend
+* Wrote the User Manual in our client documentation
+* Kept the project management doc up to date with axed scope 
+* Wrote the documentation regarding front end tests
+
 ###Sarah Morris:
--System architecture (component diagram) - Initial and updates
--Get - Species Example API in Scala codebase - Implementation and test
--Get - Species Info API in Scala codebase - Implementation and test
--Implemented CORS to allow front and back ends to communicate
--Species list, with pop-up image and description in front-end
--Post - Image classification in front-end
--Deployment
--Helped with Client Documentation
+* System architecture (component diagram) - Initial and updates
+* Get - Species Example API in Scala codebase - Implementation and test
+* Get - Species Info API in Scala codebase - Implementation and test
+* Implemented CORS to allow front and back ends to communicate
+* Species list, with pop-up image and description in front-end
+* Post - Image classification in front-end
+* Deployment
+* Helped with Client Documentation
+
 ###Leah Olexson:
--Front-end Implementation
--Front-end Testing
+* Front-end Implementation
+* Front-end Testing
+
 ###Megan Sumner
--Summary of the project in the requirement documentation
--System architecture (Logical model of system domain) - Initial and updates
--Learning of Scala, helping with the Random Image API implementation and testing (With Wyatt)
--Refactoring of front end code including the removal of unnecessary requests
--Personalized the website to make it more related to the ABMI
--Screencasting, recording audio and editing of video
+* Summary of the project in the requirement documentation
+* System architecture (Logical model of system domain) - Initial and updates
+* Learning of Scala, helping with the Random Image API implementation and testing (With Wyatt)
+* Refactoring of front end code including the removal of unnecessary requests
+* Personalized the website to make it more related to the ABMI
+* Screencasting, recording audio and editing of video
 
 
