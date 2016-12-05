@@ -1,10 +1,10 @@
 ##Contents  
-[Project Overview](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document#project_overview)  
-[Project Glossary](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document#project_glossary)  
-[Storyboard](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document#storyboard)  
-[User Stories](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document#user_stories)  
-[Technical Resources](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document#technical_resources)  
-[Similar Products](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Requirements-Document#similar_products)  
+[Project Overview](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements#project-overview)  
+[Project Glossary](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements#project_glossary)  
+[Storyboard](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements#storyboard)  
+[User Stories](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements#user_stories)  
+[Technical Resources](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements#technical_resources)  
+[Similar Products](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements#similar_products)  
   
 <a name="project_overview"></a>
 ## Project Overview  
@@ -15,8 +15,7 @@ The crowdsourced species identification project will improve and expand on an ex
 Definition of any words that may not be familiar to all involved in the project.  
   
 **Camera trap (CamTrap)** - a motion activated camera used to take pictures of animals in certain locations  
-**Expert user** - an approved user who has lots of experiences tagging images  
-**Novice user** - a new user to the system that may need more guidance in tagging images  
+**Novice user** - a new user to the system that may need more guidance in tagging images. This user is not logged in.  
 **ABMI** - Alberta Biodiversity Monitoring Institute   
 
 <a name="storyboard"></a>
@@ -26,30 +25,9 @@ Prototype screens of major workflow patterns through the system.
 
 <a name="user_stories"></a>
 ## User Stories  
-
-### Administrator  
-**_As an administrator I can filter out pictures of people or identifying vehicles_**  
-- Try it with a picture with a vehicle 
-- Try it with a picture of a person 
-- Try it with a blurred distant person 
-- Try it with a blurred distant vehicle 
-- Try it with multiple people close together 
-   
-**_As an administrator I can filter out false positives or bad pictures_**   
-- Try it with an empty picture 
-- Try it with a blurry picture 
-  
-**_As an administrator I can accept people as experts_**    
-- Try adding an expert 
-- Try upgrading a novice user to an expert  
-  
+ 
 ### Novice User   
-**_As a Novice user I can draw boxes around the animals in the pictures so that we can train the program to find the animals_**   
-- Try it with a small animal 
-- Try it with a large animal (eg. moose) 
-- Try it when there is no animal 
-- Try it with a blurry distant animal
-  
+
 **_As a Novice User I can be shown three consecutive pictures of the same animal so I can identify it better_**   
 - Try it with good pictures of animals 
 - Try it with a small animal 
@@ -60,14 +38,6 @@ Prototype screens of major workflow patterns through the system.
 - Try it with all the different animals 
 - Try not selecting an animal 
   
-**_As a Novice User I can be shown a list of animals I can compare the animal’s body size_**  
-- Try it with all the different animals 
-- Try not selecting animals
-  
-**_As a Novice User I can be shown a list of animals I can compare the animal’s coat_**   
-- Try it with all the different animals 
-- Try not selecting an animal
-  
 **_As a Novice User I can be shown a tutorial so I can learn the system_**  
 - Try doing the tutorial right 
 - Try doing the tutorial wrong 
@@ -76,41 +46,9 @@ Prototype screens of major workflow patterns through the system.
 **_As a Novice User I can be shown pictures of the animal I think it is to confirm my choice_**   
 - Try it with all the different animals
   
-**_As a Novice user I can be shown different variations of the animal to choose from (ex. Young, adult male, adult female)_**  
-- Try it with all the different animals and all the selections for all the animals
-  
-**_As a Novice user I can identify the behaviour of the animal from a list of suggestions_**  
-- Try all the different animals and all the different behaviours
-  
 **_As a Novice user I can choose to be shown another picture set after identifying the first one_**  
 - Try after completing one 
 - Try exiting out and coming back into the system halfway through
-  
-**_As a Novice User I can sign in as a user_**  
-- Try signing in right 
-- Try signing in wrong
-- Try creating an account
-  
-**_As a Novice User I can gain experience points and badges_**  
-- Try gaining experience points 
-- Try getting all the badges
-  
-**_As a Novice User I can have a user profile_**  
-- Try looking at the profile 
-- Try viewing the picture from another account
-- Try editing the profile
-  
-**_As a Novice User I can have a profile picture_**  
-- Try viewing the picture 
-- Try changing the picture 
-- Try viewing the picture from another account
-  
-### Expert User  
-**_As an Expert User I have the Novice User Functionality_**   
-- Try the Novice User functions as an expert
-  
-**_As an Expert User I can be given less guidance and have quicker flow through the program_**  
-- Try going through faster as an expert
   
 <a name="technical_resources"></a>
 ## Technical Resources  
