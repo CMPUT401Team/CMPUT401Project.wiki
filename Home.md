@@ -33,4 +33,8 @@
 
 [Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Design-Document)
 
+
+
+[Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements)
+
 [Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint5/Documentation/html)
