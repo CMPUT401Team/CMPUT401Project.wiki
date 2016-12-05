@@ -13,18 +13,19 @@ You will see a large photo in the middle of your screen to the left. That photo 
 To begin tagging, examine the photo on the left and determine the type of species it appears to be. Then look at the species list on the right and choose the most appropriate animal that the photo could be. Click on the name of that animal. If the photo does not appear to have any animals in it check the nothing here button and skip to step 6.
 Once you have selected the animal type from the list on the right, you will select the number of animals in the photo, after that is done you select the identify button. Once that has been clicked you will see your tag appear in the top left corner of the animal photo.
  Once you see your tag appear you can click the “finish” button below your photo. The “finish” button will transform into the “next image” button. Select the “next image” button to obtain a new image to classify. Repeat steps 3-6.
-Administrators Guide
-Installing the Frontend Locally
+
+#Administrators Guide
+##Installing the Frontend Locally
 Requires Node.js. It's recommended you manage your Node installations with nvm.
 
 
 npm install installs dependencies.
 
 
-Node Version
-4.6.0
-NPM version
-2.15.9
+**Node Version**
+**4.6.0**
+**NPM version**
+**2.15.9**
 
 
 In app/lib/ of your project, open config.coffee.  In here, set the environment variables for the camtraps api key and the AWS url.
@@ -40,14 +41,14 @@ to freshen up your dependencies. And read the warnings, they should should tell 
 
 
 
-Running the Frontend Locally
+##Running the Frontend Locally
 If the frontend has been installed correctly the only thing needed to start the frontend server is to navigate to the /classification-workflow-builder/ folder and enter npm start in terminal.
 
 
 The frontend requires the camtraps backend to be running and postgresql database to be running.
 
 
-Backend Installation and Running it Locally
+##Backend Installation and Running it Locally
 The backend is a Lightbend Activator with Play framework for Scala project.  You will need to install Lightbend Activator with Play Framework, version 2.3.  
 
 
@@ -85,7 +86,7 @@ This api is used to get all the information about all species that is needed to 
 "example-images": "unknown",
 "description": "unknown"
 }...
-`]
+]`
 
 
 
@@ -102,7 +103,7 @@ This api returns example photos of a single species defined by the id provided i
   "https://camtraps.s3.amazonaws.com/examples/BlackBear3.jpg",
   "https://camtraps.s3.amazonaws.com/examples/BlackBear4.jpg",
   "https://camtraps.s3.amazonaws.com/examples/BlackBear5.jpg"
-`]
+]`
 
 
 ###Random Image:
@@ -118,7 +119,7 @@ This endpoint returns a random image from the database. Currently this endpoint 
      "id": 1,
      "link":"https://camtraps.s3.amazonaws.com/examples/BlackBear5.jpg"
    }
-`]
+]`
 
 
 ###Tag Image:
@@ -136,7 +137,7 @@ The post body must contain that following:
 '{
   "image-ids":[1,2,3],
   "tag-id":1
-'}
+}`
 
 
 Image-ids is an array of image ids from the back-end, and tag-id is the id of the species that the list of images are being classified as.
