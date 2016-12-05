@@ -45,4 +45,8 @@
 
 [Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-5:-Requirements)
 
+[Team Roles](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Team-Roles)
+
+[Test Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Test-Documentation)
+
 [Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint5/Documentation/html)
