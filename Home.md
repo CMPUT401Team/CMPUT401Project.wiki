@@ -13,9 +13,9 @@
 
 [Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-3:-Design-Document)
 
-[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-3:-Project-Management)
+[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-3:-Project-Management-Document)
 
-[Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-3:-Requirements)
+[Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-3:-Requirements-Document)
 
 [Generated Documentation](https://github.com/CMPUT401Team/CMPUT401Project/tree/master/Sprint3/Documentation/html)
 
@@ -23,7 +23,7 @@
 
 [Design Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-4:-Design-Document)
 
-[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-4:-Project-Management)
+[Project Management Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-4:-Project-Management-Document)
 
 [Requirements Document](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Sprint-4:-Requirements)
 
