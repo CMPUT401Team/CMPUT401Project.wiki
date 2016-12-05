@@ -1,18 +1,17 @@
-User Manual
-Getting to the Animal Tagging Page
+#User Manual
+##Getting to the Animal Tagging Page
+
+1. Open the ABMI homepage by going to the link provided by ABMI or if running the frontend server locally on localhost:6001. 
+2. Click the Get Started button. You will be redirected to the animal tagging page.
 
 
-Open the ABMI homepage by going to the link provided by ABMI or if running the frontend server locally on localhost:6001. 
-Click the Get Started button. You will be redirected to the animal tagging page.
-
-
-Animal Tagging Page
-Once you have been redirected to the animal tagging page you will be greeted with a tutorial window.
-You can skip the tutorial by clicking the “x” in the top right corner of the tutorial pop up. Continue clicking “next” and reading the tutorial until you find the “Finish” button. Once you select the “finish” button the tutorial window will disappear and you will be able to start tagging.
-You will see a large photo in the middle of your screen to the left. That photo is the animal that you will be tagging. In a large box to the right you will see a large number of animal and species names.
-To begin tagging, examine the photo on the left and determine the type of species it appears to be. Then look at the species list on the right and choose the most appropriate animal that the photo could be. Click on the name of that animal. If the photo does not appear to have any animals in it check the nothing here button and skip to step 6.
-Once you have selected the animal type from the list on the right, you will select the number of animals in the photo, after that is done you select the identify button. Once that has been clicked you will see your tag appear in the top left corner of the animal photo.
- Once you see your tag appear you can click the “finish” button below your photo. The “finish” button will transform into the “next image” button. Select the “next image” button to obtain a new image to classify. Repeat steps 3-6.
+##Animal Tagging Page
+1. Once you have been redirected to the animal tagging page you will be greeted with a tutorial window.
+2. You can skip the tutorial by clicking the “x” in the top right corner of the tutorial pop up. Continue clicking “next” and reading the tutorial until you find the “Finish” button. Once you select the “finish” button the tutorial window will disappear and you will be able to start tagging.
+3. You will see a large photo in the middle of your screen to the left. That photo is the animal that you will be tagging. In a large box to the right you will see a large number of animal and species names.
+4. To begin tagging, examine the photo on the left and determine the type of species it appears to be. Then look at the species list on the right and choose the most appropriate animal that the photo could be. Click on the name of that animal. If the photo does not appear to have any animals in it check the nothing here button and skip to step 6.
+5. Once you have selected the animal type from the list on the right, you will select the number of animals in the photo, after that is done you select the identify button. Once that has been clicked you will see your tag appear in the top left corner of the animal photo.
+6. Once you see your tag appear you can click the “finish” button below your photo. The “finish” button will transform into the “next image” button. Select the “next image” button to obtain a new image to classify. Repeat steps 3-6.
 
 #Administrators Guide
 ##Installing the Frontend Locally
@@ -134,7 +133,7 @@ This endpoint is for classifying an image as a certain species.
 The post body must contain that following:
 
 
-'{
+`{
   "image-ids":[1,2,3],
   "tag-id":1
 }`
