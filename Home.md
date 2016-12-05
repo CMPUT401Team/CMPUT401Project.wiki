@@ -2,6 +2,7 @@
 
 ## Documentation
 [Client Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Client-Documentation)
+
 [Test Documentation](https://github.com/CMPUT401Team/CMPUT401Project/wiki/Test-Documentation)
   
 ## Sprint 2
