@@ -7,15 +7,17 @@
 * Updated page to include scroll bars and pulled out some of the unimplemented stuff like filtering and searching.
 * Updated the tutorial so it fit with the new system 
 * Updated the team page to include our team members and took out the wisconsin specific parts
+
 ###Wyatt Fleming:
--Core behaviours of system (state diagram) - Initial and updates
--Technical resources & similar products in requirements doc
--Get - Random Image API in Scala codebase - Implementation and test
--Post - classify Image API in Scala codebase - Implementation and test
--Helped with displaying random image in front-end
--Presentation/demo slides
--Backend test documentation
--Random image and tag image endpoint description in Client Documentation
+* Core behaviours of system (state diagram) - Initial and updates
+* Technical resources & similar products in requirements doc
+* Get - Random Image API in Scala codebase - Implementation and test
+* Post - classify Image API in Scala codebase - Implementation and test
+* Helped with displaying random image in front-end
+* Presentation/demo slides
+* Backend test documentation
+* Random image and tag image endpoint description in Client Documentation
+
 ###Alex Makepeace:
 -Initial Project Management Document - In depth writeups of every feature, both core and wish list including all specific due dates as well as dependencies
 -Importing all current work items to the github for easy assignment
