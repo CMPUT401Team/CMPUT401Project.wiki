@@ -31,3 +31,8 @@
 **Code, Documentation, and Testing [65/10/15]**
 
 **Project Managment [10/10]**
+
+## **Sprint 4 [95/100]**
+
+## **Sprint 5 [100/100]**
+* Based on your demonstration to her, Dr. Stroulia has adjusted your mark to 90. Please contact her if you have any questions regarding this.
